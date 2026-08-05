@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Report App</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background:#2193b0;
+            background:linear-gradient(to right,#6dd5ed,#2193b0);
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .card{
+            background:white;
+            color:#333;
+            padding:40px;
+            border-radius:15px;
+            width:320px;
+            text-align:center;
+            box-shadow:0 10px 25px rgba(0,0,0,.2);
+        }
+
+        h1{
+            margin-bottom:10px;
+        }
+
+        h2{
+            font-size:48px;
+            margin:15px 0;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>{{ weather.city }}</h1>
+
+<h2>{{ weather.temperature }}</h2>
+
+<p>{{ weather.description }}</p>
+
+</div>
+
+</body>
+</html>
